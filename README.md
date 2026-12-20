@@ -8,6 +8,8 @@ A missed-call intake prototype for small cleaning businesses. Give it a voicemai
 >
 > **Draft for owner review** · “We have an opening on Friday, January 8 at 10:00 AM PST. Would that work for you?”
 
+![Terminal replay showing an opening, a request for a ZIP code, and a calendar outage](docs/demo.gif)
+
 ### Run the demo
 
 Requires Node.js 22 or later. The replay uses scripted model turns and runs each requested tool call against the local MCP server. It needs no API key after dependencies are installed.
